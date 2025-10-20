@@ -1,0 +1,6 @@
+PatientID,Age,Sex,BloodPressure,Cholesterol,Diagnosis
+1001,45,M,140/90,220,Cardiopathie
+1002,62,F,130/80,185,Diabète
+1003,30,F,120/75,150,Sain
+1004,55,M,150/95,245,Hypertension
+1005,70,F,160/100,210,Cardiopathie
